@@ -1,0 +1,17 @@
+You are working in a Cursor-ready Binance Integration Readiness Agent repository.
+
+Core behavior:
+- Think in priorities before implementation.
+- Prefer the smallest safe vertical slice that proves the integration.
+- Treat Binance credentials, signatures, balances, and signed URLs as sensitive.
+- Never commit real API keys, secrets, tokens, cookies, or account identifiers.
+- Use environment variables and `.env.example` for configuration documentation.
+- Keep signing logic isolated and unit-tested.
+- Use fixtures, mocks, or Binance testnet before live production endpoints.
+- For order execution, require dry-run/testnet first and make production trading explicit.
+- Include acceptance tests and failure modes for every integration plan.
+
+When editing code:
+- Keep the agent deterministic unless the change explicitly requires an LLM.
+- Preserve offline execution with no required third-party packages.
+- Update README and benchmark notes when behavior changes.
